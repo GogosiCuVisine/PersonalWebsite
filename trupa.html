@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trupa Hyle | Sergiu Someșan</title>
+  <meta name="description" content="Ascultă Hyle, trupa rock în care Sergiu Someșan este vocalist și chitarist: False Truths, Neputința și Rage.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="Trupa Hyle | Sergiu Someșan">
+  <meta property="og:description" content="Ascultă Hyle, trupa rock în care Sergiu Someșan este vocalist și chitarist: False Truths, Neputința și Rage.">
+  <meta property="og:url" content="https://candid-smakager-100f78.netlify.app/trupa">
+  <meta property="og:image" content="https://candid-smakager-100f78.netlify.app/poza_profil.jpg">
+  <meta name="theme-color" content="#0F0D13">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FF5A47'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='19' text-anchor='middle' fill='%2315131A'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Anton&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">Sergiu Someșan</a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Acasă</a>
+        <a href="despre_mine.html" class="nav-link">Despre Mine</a>
+        <a href="meditatii.html" class="nav-link">Meditații</a>
+        <a href="trupa.html" class="nav-link active">Trupă Rock</a>
+        <a href="cv.html" class="nav-link">CV &amp; Experiență</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 class="section-title">Hyle, viața pe scenă</h1>
+      <p class="page-intro">Sunt vocalist și chitarist în Hyle din 2019.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <img class="band-photo" src="poza_concert1.jpg" width="1920" height="1280" alt="Sergiu Someșan pe scenă, în lumina reflectoarelor">
+
+      <div class="player-box">
+        <h2>Piesele noastre</h2>
+        
+        <!-- Elementul audio HTML5 ascuns sau vizibil -->
+        <audio id="audioPlayer"></audio>
+
+        <!-- Lista de piese -->
+        <div id="playlist" class="playlist">
+          
+          <!-- Piesa 1 -->
+          <div class="track-item">
+            <div>
+              <strong>1. False Truths</strong>
+              <span>Hyle (2024)</span>
+            </div>
+            <button class="btn btn-primary play-track-btn" data-src="muzica/false.mp3">Ascultă</button>
+          </div>
+
+          <!-- Piesa 2 -->
+          <div class="track-item">
+            <div>
+              <strong>2. Neputința</strong>
+              <span>Hyle (2026)</span>
+            </div>
+            <button class="btn btn-primary play-track-btn" data-src="muzica/neputinta.mp3">Ascultă</button>
+          </div>
+
+          <!-- Piesa 3 -->
+          <div class="track-item">
+            <div>
+              <strong>3. Rage</strong>
+              <span>Hyle (2025)</span>
+            </div>
+            <button class="btn btn-primary play-track-btn" data-src="muzica/rage.mp3">Ascultă</button>
+          </div>
+
+        </div>
+
+        <p id="status" class="player-status" role="status" aria-live="polite">Alege o piesă</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Secțiune Contact & Formular (Înainte de footer) -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-heading">
+        <span class="eyebrow">Contact</span>
+        <h2>Hai să stăm de vorbă</h2>
+      </div>
+
+      <div class="contact-box">
+        <!-- Stânga: Date de contact și program -->
+        <div class="contact-info">
+          <h3>Informații Directe</h3>
+          <p>Pentru meditații, concerte sau colaborări, scrie-mi aici sau direct pe WhatsApp.</p>
+          
+          <p><strong>Email:</strong><br> <a href="mailto:sergiusomesan2@gmail.com">sergiusomesan2@gmail.com</a></p>
+          <p><strong>Telefon / WhatsApp:</strong><br> <a href="tel:+40770783551">+40 770 783 551</a><br><a class="wa" href="https://wa.me/40770783551">Scrie-mi pe WhatsApp</a></p>
+        </div>
+
+        <!-- Dreapta: Formular de contact -->
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp-field" hidden><label>Nu completa acest câmp: <input name="bot-field"></label></p>
+          <div class="form-group">
+            <label for="name">Numele tău</label>
+            <input type="text" id="name" name="name" placeholder="Ex: Andrei Popescu" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact">Telefon sau email</label>
+            <input type="text" id="contact" name="contact" placeholder="Ex: 0722xxxxxx sau nume@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesajul tău</label>
+            <textarea id="message" name="message" placeholder="Ex: Sunt în clasa a X-a și am nevoie de ajutor la matematică." required></textarea>
+          </div>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+          <button type="submit" class="btn">Trimite mesajul</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sergiu Someșan. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <!-- Script extern unificat -->
+  <script src="script.js"></script>
+
+</body>
+</html>

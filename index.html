@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sergiu Someșan | Profesor de informatică și matematică, vocalist rock</title>
+  <meta name="description" content="Meditații online de matematică (clasele I–XII) și informatică (C++, C#, SQL, Java, Unity) cu Sergiu Someșan, vocalist și chitarist în trupa Hyle.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="Sergiu Someșan | Profesor de informatică și matematică, vocalist rock">
+  <meta property="og:description" content="Meditații online de matematică (clasele I–XII) și informatică (C++, C#, SQL, Java, Unity) cu Sergiu Someșan, vocalist și chitarist în trupa Hyle.">
+  <meta property="og:url" content="https://candid-smakager-100f78.netlify.app/">
+  <meta property="og:image" content="https://candid-smakager-100f78.netlify.app/poza_profil.jpg">
+  <meta name="theme-color" content="#0F0D13">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FF5A47'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='19' text-anchor='middle' fill='%2315131A'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Anton&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">Sergiu Someșan</a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Acasă</a>
+        <a href="despre_mine.html" class="nav-link">Despre Mine</a>
+        <a href="meditatii.html" class="nav-link">Meditații</a>
+        <a href="trupa.html" class="nav-link">Trupă Rock</a>
+        <a href="cv.html" class="nav-link">CV &amp; Experiență</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Prezentare -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1 class="hero-title">Profesor de informatică și matematică. <span>Vocalist rock.</span></h1>
+        <p class="hero-subtitle">Meditații online de matematică pentru clasele I–XII și de informatică, de la Bacalaureat la facultate. Pe scenă, sunt vocalist și chitarist în trupa Hyle.</p>
+        <div class="hero-buttons">
+          <a href="meditatii.html" class="btn btn-primary">Vreau meditații</a>
+          <a href="trupa.html" class="btn btn-outline">Ascultă trupa</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="poza_profil.jpg" width="1600" height="1067" alt="Sergiu Someșan cântând la chitară și voce pe scenă">
+      </div>
+    </div>
+  </section>
+
+  <!-- Secțiuni rapide -->
+  <section class="section" style="padding-top: 1rem;">
+    <div class="container">
+      <h2 class="section-title">Ce găsești aici</h2>
+      <div class="cards-grid">
+
+        <div class="card card-meditatii" style="background-image: url('meditatii1.jpg');">
+          <h3>Meditații la matematică și informatică</h3>
+          <p>Matematică pentru clasele I–XII și informatică pentru liceu și facultate, explicate pe înțelesul tău, în ritmul tău.</p>
+          <a href="meditatii.html" class="btn btn-outline">Vezi ce predau</a>
+        </div>
+
+        <div class="card card-trupa" style="background-image: url('poza_concert1.jpg');">
+          <h3>Vocalist și chitarist în Hyle</h3>
+          <p>Ascultă trei dintre piesele noastre: False Truths, Neputința și Rage.</p>
+          <a href="trupa.html" class="btn btn-outline">Ascultă piesele</a>
+        </div>
+
+        <div class="card card-cv" style="background-image: url('background1.png');">
+          <h3>Studii și experiență</h3>
+          <p>Licență în informatică, profil matematică-informatică în liceu, atestate și CV-ul complet.</p>
+          <a href="cv.html" class="btn btn-outline">Vezi CV-ul</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-heading">
+        <span class="eyebrow">Contact</span>
+        <h2>Hai să stăm de vorbă</h2>
+      </div>
+
+      <div class="contact-box">
+        <div class="contact-info">
+          <h3>Informații Directe</h3>
+          <p>Pentru meditații, concerte sau colaborări, scrie-mi aici sau direct pe WhatsApp.</p>
+          <p><strong>Email:</strong><br> <a href="mailto:sergiusomesan2@gmail.com">sergiusomesan2@gmail.com</a></p>
+          <p><strong>Telefon / WhatsApp:</strong><br> <a href="tel:+40770783551">+40 770 783 551</a><br><a class="wa" href="https://wa.me/40770783551">Scrie-mi pe WhatsApp</a></p>
+        </div>
+
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp-field" hidden><label>Nu completa acest câmp: <input name="bot-field"></label></p>
+          <div class="form-group">
+            <label for="name">Numele tău</label>
+            <input type="text" id="name" name="name" placeholder="Ex: Andrei Popescu" required>
+          </div>
+          <div class="form-group">
+            <label for="contact">Telefon sau email</label>
+            <input type="text" id="contact" name="contact" placeholder="Ex: 0722xxxxxx sau nume@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Mesajul tău</label>
+            <textarea id="message" name="message" placeholder="Ex: Sunt în clasa a X-a și am nevoie de ajutor la matematică." required></textarea>
+          </div>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn">Trimite mesajul</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Sergiu Someșan. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
